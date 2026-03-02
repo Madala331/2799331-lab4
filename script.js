@@ -58,7 +58,7 @@ async function searchCountry(countryName) {
         errorMessage.classList.remove('hidden');
     } finally {
        
-        
+        spinner.classList.add('hidden');
     }
 }
 
